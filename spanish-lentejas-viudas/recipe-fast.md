@@ -24,17 +24,17 @@ A more refined version of this recipe can be found [here](recipe-refined.md).
 - Extra virgin olive oil: 4 tablespoons
 - Salt to taste
 
+> ***Pardina* lentils** (a small Spanish brown/earthy variety) can be
+> substituted
+> with green lentils. Cook time may vary. Don't use split lentils or varieties
+> that stay too firm or break down.
 
-  > Pardina lentils (a small Spanish brown/earthy variety) can be substituted
-  > with green lentils. Cook time may vary. Don't use split lentils or varieties
-  > that stay too firm or break down.
-
-  > I use *picante* (spicy) type of *pimentón de la Vera* (Spanish smoked
-  > paprika powder). 1 teaspoon doesn't really make the dish spicy. You can use
-  > *dulce* (sweet) or *agridulce* if you prefer. Adjust to taste. Keep in mind
-  > that other types of paprika may not have the same flavor profile, and some
-  > might be too spicy for this dish. I'd stick to the real Spanish *pimentón*
-  > as it's a key ingredient.
+> I use *picante* (spicy) type of *pimentón de la Vera* (Spanish smoked
+> paprika powder). 1 teaspoon doesn't really make the dish spicy. You can use
+> *dulce* (sweet) or *agridulce* if you prefer. Adjust to taste. Keep in mind
+> that other types of paprika may not have the same flavor profile, and some
+> might be too spicy for this dish. I'd stick to the real Spanish *pimentón*
+> as it's a key ingredient.
 
 ## Steps
 
@@ -47,10 +47,10 @@ A more refined version of this recipe can be found [here](recipe-refined.md).
    > Discard floating lentils and any debris. Some packages of lentils may
    > contain small stones, check and remove them before cooking.
 
-2. In a large pot, heat 4 tablespoons of olive oil over medium heat. Fry the
-   minced garlic for less than a minute, then add the chopped onion and
-   carrots, cook slowly until onions are translucent but avoid browning, about
-   10 minutes.
+2. In a large heavy-bottomed pot, heat 4 tablespoons of olive oil over medium
+   heat. Fry the minced garlic for less than a minute, then add the chopped
+   onion and carrots, cook slowly until onions are translucent but avoid
+   browning, about 10 minutes.
 
    > A popular variation is to add leek together with the onion and carrot. If
    > you like leeks, add 1 small leek, white and light green parts only,

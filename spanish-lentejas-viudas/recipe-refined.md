@@ -1,26 +1,25 @@
 # Spanish Lentejas Viudas (Spanish Meatless Lentil Stew)
 
-*Lentejas viudas* (literally, "widowed lentils") is a traditional Spanish dish
-consisting of a meatless lentil stew. The term *viudas* refers to the absence of
-meat, particularly chorizo or other cured meats commonly found in Spanish lentil
-stews.
+*Lentejas viudas* are a traditional Spanish lentil stew dish. The term *viudas*
+(widowed), signifies the absence of meat, particularly chorizo or other cured
+meats typically found in Spanish stews.
 
-This humble dish gets its flavor from a traditional Spanish sofrito made with
-extra virgin olive oil, onion, green pepper, carrot, garlic, tomato and Spanish
-smoked paprika.
+This humble dish gets its flavor from a traditional Spanish *sofrito*, The
+result is a hearty, flavorful stew that is both satisfying and comforting.
+Note that there isn't a canonical recipe for Spanish lentil stews, as it is a
+traditional dish that has been passed down through generations, with many
+regional variations, and from family to family.
 
 A simpler and faster version of this recipe can be found [here](recipe-fast.md).
 
-**4 portions**
-
-## Ingredients
+## Ingredients (4 portions):
 
 - *Pardina* lentils: 350 g
 - Garlic: 2 cloves, minced
 - Onion: 1 large, finely chopped
-- Green pepper: half medium pepper, finely diced
+- Green pepper: half medium pepper, finely diced.
 - Carrots: 3 medium, diced
-- Leek: 1 medium, white and light green parts only, finely sliced
+- Leek: 1 small, white and light green parts only, finely sliced
 - Ripe tomato: 1 medium, peeled and grated
 - Potato: 2 medium, peeled and *chascadas* (cracked) into chunks
 - Dry white wine: 100 ml (e.g. *Verdejo* or *Albariño*, avoid sweet)
@@ -30,139 +29,105 @@ A simpler and faster version of this recipe can be found [here](recipe-fast.md).
 - Extra virgin olive oil: 4 tablespoons
 - Salt to taste
 
-> **Lentils:** Spanish pardina lentils are small brown lentils with a delicate,
-> earthy flavor. They can be substituted with green or brown lentils, although
-> cooking times may vary.
+> ***Pardina* lentils** (a small Spanish brown/earthy variety) can be
+> substituted
+> with green lentils. Cook time may vary. Don't use split lentils or varieties
+> that stay too firm or break down.
 
-> **Green pepper:** I recommend using a Spanish green frying pepper (*pimiento
-> verde italiano*) rather than a green bell pepper. It has thinner flesh and a
-> more delicate flavour that complements the other vegetables without
-> overpowering
-> the stew.
+> I use *picante* (spicy) type of *pimentón de la Vera* (Spanish smoked
+> paprika powder). 1 teaspoon doesn't really make the dish spicy. You can use
+> *dulce* (sweet) or *agridulce* if you prefer. Adjust to taste. Keep in mind
+> that other types of paprika may not have the same flavor profile, and some
+> might be too spicy for this dish. I'd stick to the real Spanish *pimentón*
+> as it's a key ingredient.
 
-> **Pimentón:** I use *picante* (hot) pimentón de la Vera. One teaspoon adds
-> depth and a subtle warmth rather than making the dish particularly spicy. You
-> can use *dulce* (sweet) or *agridulce* (bittersweet) instead, according to
-> your
-> preference. Authentic Spanish smoked paprika is particularly important because
-> its distinctive smoky flavour is central to the character of this dish.
-
-> **Wine:** Use a dry white wine, preferably Spanish. Verdejo or Albariño are
-> good choices. Avoid sweet wines.
-
-> **Optional variation:** A medium leek, using only the white and light green
-> parts, finely sliced, can be added together with the onion.
+> The *chascadas* technique for cutting potatoes is a traditional Spanish method
+> that involves cracking the potato into chunks rather than cutting it cleanly.
+> This technique helps the potato absorb more flavor from the stew and creates a
+> more rustic texture.
 
 ## Steps
 
-### 1. Prepare the lentils
+### 1. Prepare the lentils the night before
 
-Rinse the lentils thoroughly under cold running water. Discard any floating
-lentils and remove any debris or small stones.
+Rinse the lentils under cold water. Leave covered in water for 12 hours to
+soften.
 
-Soaking is optional for Spanish pardina lentils, but you can leave them covered
-in cold water for 30 minutes to 12 hours if you prefer. Drain and rinse before
-cooking.
+> Discard floating lentils and any debris. Check for little stones.
 
-If you don't have time to soak them, simply rinse and use them directly. Cooking
-time may be slightly longer.
+### 2. Prepare the *sofrito* base
 
-### 2. Prepare the sofrito
+Heat the extra virgin olive oil in a large, heavy-bottomed pot over medium heat.
 
-Heat the extra virgin olive oil in a large, heavy-bottomed pot over medium-low
-heat.
+Add the minced garlic and cook for less than 60 seconds until fragrant, add the
+chopped onion and cook gently for around 7 minutes, stirring occasionally until
+soft and translucent. Avoid browning.
 
-Add the chopped onion and cook gently for 5–7 minutes, stirring occasionally,
-until soft and translucent.
+> Optional: Adding a little fine salt now helps soften the onions faster.
 
-Add the diced green pepper and cook for another 3–4 minutes.
+Add the diced green pepper the diced carrots and continue cooking for  
+approximately 5 minutes, allowing the vegetables to soften and release their
+sweetness.
 
-Add the diced carrots and continue cooking for approximately 5 minutes, allowing
-the vegetables to soften and release their sweetness.
-
-Add the minced garlic and cook for another 30–45 seconds, taking care not to let
-it brown or burn.
-
-### 3. Add and reduce the wine
-
-Pour in the dry white wine. Increase the heat slightly and let it simmer for
-approximately 3–5 minutes, stirring occasionally, until it has reduced
+Add and reduce the wine. Increase the heat slightly and let it simmer for
+approximately 3 to 5 minutes, stirring occasionally, until it has reduced
 significantly.
 
-This deglazes the pot and incorporates the flavours developed during the
-sautéing process.
+Briefly remove the pot from the heat now. This is important to avoid burning
+the paprika in the next step. *Pimentón* is delicate and can easily become
+bitter if exposed to high heat.
 
-### 4. Add the pimentón and tomato
-
-Reduce the heat to low or briefly remove the pot from the heat.
-
-Add the Spanish smoked paprika directly to the hot olive oil and stir
-continuously for approximately 10–15 seconds, allowing it to release its aroma
-and infuse the oil.
-
-Be careful not to burn the paprika, as it can quickly become bitter.
+Add the *pimentón* directly to the hot olive oil and stir continuously for
+10 to 15 seconds, allowing it to release its aroma and infuse the oil.
 
 Immediately add the grated tomato and stir well to combine.
 
-Cook gently for another 5–8 minutes, stirring occasionally, until the tomato has
-broken down and most of its excess moisture has evaporated, leaving a rich,
+Cook gently for another 5 to 7 minutes, stirring occasionally, until the
+tomato has broken down and its excess moisture has evaporated, leaving a rich
 concentrated sofrito.
 
-### 5. Cook the lentils
+> *Sofrito* is the flavor base of many Spanish dishes. It's possible to batch
+> cook a large quantity of sofrito and freeze it in portions for future use.
 
-Add the drained lentils to the sofrito and stir gently to coat them in the
-vegetable and paprika mixture.
+### 3. Cook the lentils
+
+Add the drained lentils to the sofrito and stir gently to coat them in the mix.
 
 Add the ground cumin and bay leaves, then pour in enough cold water to cover the
-lentils by approximately 3–4 cm.
+lentils by approximately 1 to 2 cm.
 
 Bring to a gentle boil, then reduce the heat to low and simmer for approximately
-15–20 minutes.
+15 minutes. Avoid vigorous boiling. Do not add salt yet.
 
-Avoid vigorous boiling, as it can break the lentils and make the broth cloudy.
-
-Do not add salt yet.
-
-### 6. Add the potatoes and season
+### 4. Add the cracked potatoes and season
 
 Add the potato chunks and salt to taste.
 
-Continue simmering gently for another 15–20 minutes, or until the lentils and
-potatoes are completely tender.
+Continue simmering gently for another 15–20 minutes, or until both the lentils
+and potatoes are completely tender.
 
 Check the water level occasionally and add a little hot water if necessary to
-maintain the desired consistency.
-
-The final result should be a hearty stew with a rich, slightly thickened broth
-rather than a watery soup.
+maintain the desired consistency. The final result should be a hearty stew with
+a rich, slightly thickened broth rather than a watery soup.
 
 Stir gently and only when necessary to avoid breaking the lentils.
 
-### 7. Rest and serve
+### 5. Blend a portion of the stew to thicken it
+
+Scoop out a small portion (100 to 150 ml) of the stew avoiding potatoes, blend
+it until smooth, and return it to the pot. This will help thicken the stew and
+create a more cohesive texture.
+
+### 6. Rest and serve
 
 Taste and adjust the salt if necessary. Remove the bay leaves.
 
-Turn off the heat and let the stew rest for 5–10 minutes before serving. This
-allows the flavours to settle and the broth to develop its final consistency.
+Turn off the heat and let the stew rest for 5 to 10 minutes before serving.
+This allows the flavors to settle and the broth to develop its final
+consistency.
+
+> More resting time is better, as the flavors will develop further. For more
+> depth of flavor, you can also make the stew a day ahead and reheat gently.
 
 Serve hot, finished with a drizzle of fresh extra virgin olive oil and
 accompanied by a slice of good crusty bread.
-
-## Cooking Notes
-
-- **The sofrito is essential:** Cooking the vegetables slowly in olive oil
-  develops the flavour base of the dish. Each ingredient is added in sequence to
-  allow it to cook properly without burning or losing its character.
-- **The pimentón technique matters:** Add the paprika directly to the hot olive
-  oil, briefly infusing it before introducing the tomato. This traditional
-  Spanish technique releases its aromas and distributes its flavour throughout
-  the stew.
-- **Never burn the pimentón:** A few seconds in hot oil are enough. Add the
-  tomato immediately afterwards to prevent the paprika from burning.
-- **Keep the simmer gentle:** Lentils should cook slowly and evenly. Vigorous
-  boiling can cause them to split.
-- **Be careful with the water:** Add only what is needed. A good batch of
-  *lentejas viudas* should have a naturally thick, flavourful broth.
-- **Allow the stew to rest:** Like many traditional Spanish stews, *lentejas
-  viudas* often taste even better after resting. They can also be prepared a day
-  ahead and gently reheated.
