@@ -1,19 +1,17 @@
 # Spanish Lentejas Viudas (Spanish Meatless Lentil Stew) - Fast Version
 
-*Lentejas viudas* are a traditional Spanish dish known as a meatless lentil
-stew. The term "viudas" (widowed), signifies the absence of meat, particularly
-chorizo or other cured meats typically found in Spanish stews.
+*Lentejas viudas* are a traditional Spanish lentil stew dish. The term *viudas*
+(widowed), signifies the absence of meat, particularly chorizo or other cured
+meats typically found in Spanish stews.
 
 This version of the recipe is a simplified and faster version of the
 traditional dish, while still maintaining its authentic flavors. It skips the
 *sofrito* step and uses a more straightforward cooking method, sacrificing some
-depth of flavor for speed and convenience.
+depth of flavor and texture for speed and convenience.
 
 A more refined version of this recipe can be found [here](recipe-refined.md).
 
-4 portions.
-
-## Ingredients:
+## Ingredients (4 portions):
 
 - *Pardina* lentils: 350 g
 - Garlic: 2 cloves, minced
