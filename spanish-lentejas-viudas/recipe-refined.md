@@ -65,7 +65,7 @@ soft and translucent. Avoid browning.
 
 > Optional: Adding a little fine salt now helps soften the onions faster.
 
-Add the diced green pepper the diced carrots and continue cooking for  
+Add the diced green pepper the diced carrots and continue cooking for
 approximately 5 minutes, allowing the vegetables to soften and release their
 sweetness.
 
